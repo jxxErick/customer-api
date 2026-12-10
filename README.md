@@ -1,5 +1,7 @@
 # customer-api
 
+[![CI](https://github.com/jxxErick/customer-api/actions/workflows/ci.yml/badge.svg)](https://github.com/jxxErick/customer-api/actions/workflows/ci.yml)
+
 API REST de cadastro de clientes com preenchimento automático de endereço via [ViaCEP](https://viacep.com.br).
 
 Projeto de estudo focado em **Clean Architecture**, **SOLID**, **design patterns** e **testes unitários**.
